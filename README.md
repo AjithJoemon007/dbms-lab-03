@@ -5,7 +5,7 @@
 - **Name:** Ajith E Joemon
 - **Roll Number:** 03
 - **Question Number:** Q3
-- **Project:** Hostel Room Allotment System
+- **Project :** Hostel Room Allotment System
 
 ## Project Description
 
